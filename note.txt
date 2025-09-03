@@ -1,0 +1,10 @@
+JSON SERVER 
+    - create a folder to hold json file
+    - run command to initialize package.json (npm init -y)
+    - install json server (npm i json-server)
+    - run json server (npx json-server file_name)
+
+
+API Call in React :
+    - using axios library
+    - install using the command "npm i axios"
